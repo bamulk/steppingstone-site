@@ -18,6 +18,134 @@ export type Article = {
 // Newest first. The two oldest were carried over from the previous WordPress site.
 export const articles: Article[] = [
   {
+    slug: "a-new-year-in-recovery",
+    title: "A New Year in Recovery: Small Steps, Not Big Resolutions",
+    date: "2026-12-01",
+    excerpt:
+      "January comes with a lot of pressure to reinvent everything at once. Here's a gentler idea: the new year doesn't have to be a dramatic fresh start.",
+    image: {
+      src: "/images/news/a-new-year-in-recovery.webp",
+      width: 1200,
+      height: 630,
+      alt: "Illustration of a sunrise over rolling hills, with stepping stones leading from a small sprout, and the title A New Year in Recovery: Small Steps, Not Big Resolutions.",
+    },
+    body: [
+      {
+        type: "p",
+        text: "January comes with a lot of pressure to reinvent everything at once. New gym, new diet, new you. For women in recovery, that pressure can feel heavy. A long list of resolutions can quietly turn into a list of reasons to feel like you've fallen short.",
+      },
+      {
+        type: "p",
+        text: "Here's a gentler idea: the new year doesn't have to be a dramatic fresh start. It can be a quiet look at what's already working, and one or two small steps forward.",
+      },
+      { type: "h2", text: "Recovery is growth, not perfection" },
+      {
+        type: "p",
+        text: "SAMHSA, the federal agency that leads public health efforts on substance use and mental health, describes recovery as \"continual growth and improvement in one's health and wellness and managing setbacks.\" We love that wording. It doesn't say perfect. It says growing, and it names setbacks as part of the road.",
+      },
+      {
+        type: "p",
+        text: "SAMHSA also says that \"hope, the belief that these challenges and conditions can be overcome, is the foundation of recovery.\" If you're reading this, that hope is already part of your story.",
+      },
+      { type: "h2", text: "A simple way to look back and look ahead" },
+      {
+        type: "p",
+        text: "SAMHSA names four areas that support a life in recovery. They make a useful checklist for the turn of the year. Read through them and notice which one feels steady and which one could use a little care.",
+      },
+      {
+        type: "ul",
+        items: [
+          {
+            lead: "Health:",
+            text: "How are you caring for your body and your feelings? Are you getting rest, eating regular meals, and keeping the appointments that matter to you?",
+          },
+          {
+            lead: "Home:",
+            text: "Do you have a stable, safe place to live, with people around you who respect your recovery?",
+          },
+          {
+            lead: "Purpose:",
+            text: "What gives your days meaning? SAMHSA's examples include a job, school, volunteering, caring for family, and creative work.",
+          },
+          {
+            lead: "Community:",
+            text: "Who are the people who offer you support, friendship, love, and hope? Who could you lean on a little more?",
+          },
+        ],
+      },
+      { type: "p", text: "You don't need to fix all four. Pick one area and choose one small step." },
+      { type: "h2", text: "Small steps that add up" },
+      { type: "p", text: "A small step is one you can actually picture yourself doing this week. A few ideas:" },
+      {
+        type: "ul",
+        items: [
+          { text: "Write your meeting days into your January calendar now, before the month fills up." },
+          { text: "Call or text one supportive person each week, even just to say hello." },
+          { text: "Keep one simple routine, like making your bed, a short walk, or a few minutes of quiet in the morning." },
+          { text: "Try one thing that builds purpose: a library card, a class, a volunteer shift, or a creative project." },
+          { text: "Write down three reasons you chose recovery, and keep the list where you'll see it." },
+        ],
+      },
+      { type: "p", text: "When a step becomes easy, add another. That's how a year gets built, one day at a time." },
+      { type: "h2", text: "When a day goes sideways" },
+      {
+        type: "p",
+        text: "Hard days will come. SAMHSA notes that setbacks are a normal part of life, which is why resilience is a key part of recovery. A rough day doesn't erase the progress you've made. Reach out to your sponsor, your house, or your meeting, and start again with the next small step.",
+      },
+      { type: "h2", text: "For families: what helps" },
+      {
+        type: "p",
+        text: "SAMHSA points out that recovery is supported by peers, friends, and family. A few ways to help in the new year:",
+      },
+      {
+        type: "ul",
+        items: [
+          { text: "Ask what support looks like to her, rather than guessing." },
+          { text: "Notice and name the small wins, like a meeting kept or a hard conversation handled well." },
+          { text: "Try not to keep score of every misstep. Encouragement goes further than worry." },
+          { text: "Take care of yourself too. Family support groups exist because loving someone in recovery is real work." },
+        ],
+      },
+      { type: "h2", text: "If you need help, reach out" },
+      {
+        type: "ul",
+        items: [
+          {
+            lead: "Sacramento County BHS-SAC:",
+            text: "the county's main entry point for mental health and substance use services. Call (916) 875-1055 or toll-free (888) 881-4881, 24 hours a day, 365 days a year. California Relay: 711.",
+          },
+          {
+            lead: "SAMHSA National Helpline:",
+            text: "free, confidential treatment referral and information, 24/7. Call 1-800-662-HELP (4357). TTY: 1-800-487-4889.",
+          },
+          {
+            lead: "988 Suicide & Crisis Lifeline:",
+            text: "call or text 988, or chat at 988lifeline.org. It helps with mental health, suicide, and substance use concerns.",
+          },
+          { lead: "In an emergency:", text: "call 911." },
+        ],
+      },
+      { type: "h2", text: "One step into the new year" },
+      {
+        type: "p",
+        text: "You don't have to become someone new on January 1. You only have to take the next right step, and then the one after that. From all of us at Stepping Stone Sober Living, we're wishing you a hopeful, steady new year.",
+      },
+      { type: "h2", text: "Sources" },
+      {
+        type: "ul",
+        items: [
+          { text: "SAMHSA: About recovery", href: "https://www.samhsa.gov/substance-use/recovery/about" },
+          { text: "SAMHSA: National Helpline", href: "https://www.samhsa.gov/find-help/helplines/national-helpline" },
+          { text: "SAMHSA: 988 Suicide & Crisis Lifeline FAQs", href: "https://www.samhsa.gov/mental-health/988/faqs" },
+          {
+            text: "Sacramento County Department of Health Services: Behavioral Health Services Screening and Coordination (BHS-SAC)",
+            href: "https://dhs.saccounty.gov/us/en/behavioral-health/behavioral-health-services/entry-point/bhs-sac.html",
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: "staying-steady-through-the-holidays",
     title: "Staying Steady Through the Holidays: A Gentle Guide for Women in Recovery and Their Families",
     date: "2026-11-11",
