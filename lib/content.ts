@@ -22,13 +22,14 @@ export const mission =
 export const vision =
   "Our vision is a future where women and their children thrive in recovery—free from addiction, strengthened by community, and equipped with the tools to create healthy, stable, and purpose-driven lives.";
 
-export type Letter = { id: string; from: string; paragraphs: string[] };
+export type Letter = { id: string; from: string; paragraphs: string[]; pull?: string };
 
 // Resident letters, carried over word for word from the previous site.
 export const letters: Letter[] = [
   {
     id: "janean",
     from: "Janean Bradley",
+    pull: "I have a safe place to call home.",
     paragraphs: [
       "My name is Janean Bradley. I have lived at Stepping Stones sober Living since December of 2019. Upon move in Ashley bent over backwards to accomodate me, helping me move, worked with me to make sure my needs were met, etc.",
       "The program was gracious when I was struggling to get back on my feet and has provided safety and support as I fight my way back to recovery. I am now 6 months clean and sober, I am employed full time, I am learning to care for myself and my needs and I have a safe place to call home.",
@@ -38,6 +39,7 @@ export const letters: Letter[] = [
   {
     id: "april",
     from: "April B.",
+    pull: "I feel safe here.",
     paragraphs: [
       "I moved into Stepping Stone 7/30/20 I had 4 days sober. I can tell you it has been one of my many rewarding experiences since I got sober. I love Monday night’s where we do a women’s check in with each other. Getting to know one another with our personal shares.",
       "We have game night’s learning how to interact have fun without mind altering substance. Alcohol free. I’ve been treated like an adult. Freedom to work a program. I’ve got the Sponsor, I do the meetings. I’m changing.",

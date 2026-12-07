@@ -8,6 +8,7 @@ import { Agreements } from "./components/Agreements";
 import { Letters } from "./components/Letters";
 import { Closing } from "./components/Closing";
 import { ArrowIcon, CheckIcon } from "./components/Icons";
+import { Stone } from "./components/Stone";
 
 export default function HomePage() {
   return (
@@ -33,6 +34,11 @@ export default function HomePage() {
           </div>
 
           <div className="hero-art">
+            <div className="hero-stones" aria-hidden="true">
+              <Stone className="hero-stone hero-stone--1" />
+              <Stone className="hero-stone hero-stone--2" />
+              <Stone className="hero-stone hero-stone--3" />
+            </div>
             <Image
               src="/images/hero-women-white.png"
               alt="Watercolour painting of five women in everyday clothes walking side by side holding hands, seen from behind. One carries a toddler on her hip."
@@ -73,14 +79,17 @@ export default function HomePage() {
           </div>
           <ol className="steps">
             <li>
+              <span className="step-stone"><Stone /><span className="step-num"><span className="sr-only">Step </span>1</span></span>
               <h3 className="subtitle">Reach out</h3>
               <p>Call, text, or send the online application. Only your name and phone number are required.</p>
             </li>
             <li>
+              <span className="step-stone"><Stone /><span className="step-num"><span className="sr-only">Step </span>2</span></span>
               <h3 className="subtitle">We talk it through</h3>
               <p>We call or text you back to go over what&apos;s open, the cost, and what we ask of everyone in the house.</p>
             </li>
             <li>
+              <span className="step-stone"><Stone /><span className="step-num"><span className="sr-only">Step </span>3</span></span>
               <h3 className="subtitle">Pick a house and move in</h3>
               <p>We help you choose the house that fits. They&apos;re furnished, so you only bring your own things.</p>
             </li>

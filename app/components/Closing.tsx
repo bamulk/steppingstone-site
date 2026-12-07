@@ -1,9 +1,15 @@
 import { siteConfig } from "@/site.config";
 import { ContactActions } from "./ContactActions";
+import { Stone } from "./Stone";
 
 export function Closing() {
   return (
     <section className="closing">
+      <div className="closing-stones" aria-hidden="true">
+        <Stone />
+        <Stone />
+        <Stone />
+      </div>
       <div className="wrap closing-grid">
         <div>
           <h2 className="display">Ready to take the next step?</h2>
