@@ -30,7 +30,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${body.variable} ${display.variable}`}>
+    <html lang="en" data-scroll-behavior="smooth" className={`${body.variable} ${display.variable}`}>
       <body>
         <a className="skip" href="#main">Skip to content</a>
         <Header />

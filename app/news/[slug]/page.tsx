@@ -20,8 +20,9 @@ export function generateStaticParams() {
   return articles.map((a) => ({ slug: a.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }) {
-  const a = getArticle(params.slug);
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const a = getArticle(slug);
   if (!a) return {};
   return {
     title: a.title,
@@ -30,8 +31,9 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
   };
 }
 
-export default function ArticlePage({ params }: { params: { slug: string } }) {
-  const a = getArticle(params.slug);
+export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const a = getArticle(slug);
   if (!a) notFound();
 
   return (

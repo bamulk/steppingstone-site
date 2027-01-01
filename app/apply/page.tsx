@@ -8,8 +8,9 @@ export const metadata = {
   description: "Apply for a bed at Stepping Stone Sober Living. It takes a few minutes, and we'll call or text you back.",
 };
 
-export default function ApplyPage({ searchParams }: { searchParams: { home?: string } }) {
-  const chosen = homes.find((h) => h.id === searchParams.home);
+export default async function ApplyPage({ searchParams }: { searchParams: Promise<{ home?: string }> }) {
+  const { home } = await searchParams;
+  const chosen = homes.find((h) => h.id === home);
 
   return (
     <>
