@@ -15,6 +15,7 @@
 .article-body li::marker {
   color: var(--accent-deep);
 }
+.article-body p a,
 .article-body ul a {
   color: var(--navy);
   overflow-wrap: anywhere;

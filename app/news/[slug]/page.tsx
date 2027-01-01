@@ -2,8 +2,19 @@ import "../news.css";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { articles, formatDate, getArticle } from "@/lib/news";
+import { articles, formatDate, getArticle, type RichText } from "@/lib/news";
 import { Closing } from "@/app/components/Closing";
+
+function renderText(text: RichText) {
+  if (typeof text === "string") return text;
+  return text.map((part, i) =>
+    typeof part === "string" ? (
+      part
+    ) : (
+      <a key={i} href={part.href} target="_blank" rel="noopener noreferrer">{part.text}</a>
+    )
+  );
+}
 
 export function generateStaticParams() {
   return articles.map((a) => ({ slug: a.slug }));
@@ -55,12 +66,12 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                     <li key={j}>
                       {item.lead && <strong>{item.lead}</strong>}
                       {item.lead && " "}
-                      {item.href ? <a href={item.href} target="_blank" rel="noopener noreferrer">{item.text}</a> : item.text}
+                      {item.href ? <a href={item.href} target="_blank" rel="noopener noreferrer">{renderText(item.text)}</a> : renderText(item.text)}
                     </li>
                   ))}
                 </ul>
               ) : (
-                <p key={i}>{b.text}</p>
+                <p key={i}>{renderText(b.text)}</p>
               )
             )}
           </div>

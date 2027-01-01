@@ -1,7 +1,10 @@
-export type ListItem = { lead?: string; text: string; href?: string };
+// Plain text, or a run of text with links inside it.
+export type RichText = string | (string | { text: string; href: string })[];
+
+export type ListItem = { lead?: string; text: RichText; href?: string };
 
 export type Block =
-  | { type: "p"; text: string }
+  | { type: "p"; text: RichText }
   | { type: "h2"; text: string }
   | { type: "ul"; items: ListItem[] }
   | { type: "img"; src: string; width: number; height: number; alt: string; caption?: string };
@@ -17,6 +20,164 @@ export type Article = {
 
 // Newest first. The two oldest were carried over from the previous WordPress site.
 export const articles: Article[] = [
+  {
+    slug: "finding-your-people",
+    title: "Finding Your People: A First-Timer’s Guide to Recovery Meetings in Sacramento",
+    date: "2027-01-01",
+    excerpt:
+      "Walking into a room full of strangers can feel like the hardest part of recovery. Here’s what to expect at a first meeting, and where to find one in the Sacramento area.",
+    image: {
+      src: "/images/news/finding-your-people.webp",
+      width: 1200,
+      height: 630,
+      alt: "Illustration of a circle of stepping stones around a glowing lantern at sunset, with the title Finding Your People: A First-Timer’s Guide to Recovery Meetings in Sacramento.",
+    },
+    body: [
+      {
+        type: "p",
+        text: "Walking into a room full of strangers can feel like the hardest part of recovery. You may wonder whether you’ll have to talk, whether someone will recognize you, or whether you’ll fit in at all.",
+      },
+      {
+        type: "p",
+        text: "If so, you’re in good company. Everyone in that room had a first meeting, too. Here’s what to expect at a first meeting, and where to find one in the Sacramento area.",
+      },
+      { type: "h2", text: "Why people matter in recovery" },
+      {
+        type: "p",
+        text: "SAMHSA, the federal agency for substance use and mental health, names community as one of four areas that support a life in recovery. It describes community as “having relationships and social networks that provide support, friendship, love, and hope.”",
+      },
+      {
+        type: "p",
+        text: "Meetings are one place to start building that. They’re a regular part of the week at Stepping Stone Sober Living, too, where every woman attends recovery meetings and finds a sponsor.",
+      },
+      { type: "h2", text: "What to expect the first time" },
+      {
+        type: "ul",
+        items: [
+          {
+            lead: "You can just listen.",
+            text: "Alcoholics Anonymous (A.A.) tells newcomers they can sit, listen, and learn. Sharing is up to you.",
+          },
+          {
+            lead: "It’s free to attend.",
+            text: "A.A. and Narcotics Anonymous (NA) have no dues or fees. Members may give a little when a basket is passed.",
+          },
+          {
+            lead: "Open or closed.",
+            text: "Anyone can attend an open meeting, including family and friends. Closed meetings are for people who have, or think they may have, a problem with alcohol or drugs.",
+          },
+          {
+            lead: "Early is easier.",
+            text: "NA suggests arriving early, staying a while afterward, and asking questions.",
+          },
+        ],
+      },
+      {
+        type: "p",
+        text: "Every group has its own feel. If the first one isn’t right for you, try another.",
+      },
+      { type: "h2", text: "Where to find a meeting" },
+      {
+        type: "ul",
+        items: [
+          {
+            lead: "Alcoholics Anonymous:",
+            text: ["The Central California Fellowship serves the greater Sacramento area. Its 24-hour hotline is (916) 454-1100. The ", { text: "online meeting finder", href: "https://www.aasacramento.org/meetings" }, " lets you choose women’s, open, online, or in-person meetings."],
+          },
+          {
+            lead: "Narcotics Anonymous:",
+            text: "Call the 24-hour helpline at 1-800-600-HOPE (4673), or text your zip code to the same number for a link to a meeting list. NA welcomes people whatever drug they used.",
+          },
+          {
+            lead: "SMART Recovery:",
+            text: "These free meetings are led by trained volunteers, online and in person. They usually include a check-in, a group discussion, and practice with SMART’s tools.",
+          },
+          {
+            lead: "Women for Sobriety:",
+            text: "These free meetings are for women 18 and older, led by trained peer facilitators. Many are held online, so you can join from home.",
+          },
+        ],
+      },
+      {
+        type: "p",
+        text: "Meeting times change, so check the listing or call before you go.",
+      },
+      { type: "h2", text: "Finding a sponsor" },
+      {
+        type: "p",
+        text: "A sponsor is someone further along in recovery who shares their experience with you, one on one. A.A. says sponsor and newcomer “meet as equals.”",
+      },
+      {
+        type: "p",
+        text: "You don’t need a perfect speech to ask. Listen for someone whose recovery you admire and who feels easy to talk to. Then try, “Would you be willing to sponsor me?” A.A.’s custom is for women to sponsor women, and you’re free to change sponsors if someone else is a better fit.",
+      },
+      {
+        type: "p",
+        text: "If asking feels like too much today, ask one woman for her phone number. That counts.",
+      },
+      { type: "h2", text: "For families: there’s a room for you, too" },
+      {
+        type: "p",
+        text: ["Al-Anon is for anyone affected by someone else’s drinking, and Alateen is for teens. You can share or simply pass. Al-Anon suggests trying at least six meetings before you decide whether it helps. Meetings are held in person, online, and by phone, and you can search for one at ", { text: "al-anon.org", href: "https://al-anon.org/al-anon-meetings/" }, "."],
+      },
+      {
+        type: "p",
+        text: "You can support your loved one’s meetings in small ways as well. Offer a ride, watch the kids for an hour, or keep dinner warm. What’s said in the room is private, so let them choose what to tell you.",
+      },
+      { type: "h2", text: "If you need more than a meeting" },
+      {
+        type: "ul",
+        items: [
+          {
+            lead: "Sacramento County BHS-SAC:",
+            text: "the county’s screening and referral line for mental health and substance use services. Call (916) 875-1055 or toll-free (888) 881-4881, 24 hours a day, 365 days a year. California Relay: 711.",
+          },
+          {
+            lead: "SAMHSA National Helpline:",
+            text: "free, confidential referrals and information, 24/7, in English and Spanish. Call 1-800-662-HELP (4357). TTY: 1-800-487-4889.",
+          },
+          {
+            lead: "988 Suicide & Crisis Lifeline:",
+            text: "call or text 988 any time, for yourself or someone you’re worried about.",
+          },
+          {
+            lead: "In an emergency:",
+            text: "call 911.",
+          },
+        ],
+      },
+      { type: "h2", text: "One chair, one hour" },
+      {
+        type: "p",
+        text: "You don’t have to decide today whether you’ll go forever. Pick one meeting this week, and put it on your calendar. Bring a housemate or a friend if that helps. Then take a chair and stay for the hour.",
+      },
+      {
+        type: "p",
+        text: "From all of us at Stepping Stone Sober Living, we hope you find your people.",
+      },
+      { type: "h2", text: "Sources" },
+      {
+        type: "ul",
+        items: [
+          { text: "SAMHSA: About recovery", href: "https://www.samhsa.gov/substance-use/recovery/about" },
+          { text: "Alcoholics Anonymous: New to A.A.", href: "https://www.aa.org/new-to-aa" },
+          { text: "Alcoholics Anonymous: Frequently asked questions about A.A.", href: "https://www.aa.org/sites/default/files/literature/assets/p-57_faqAboutAA_largeprint.pdf" },
+          { text: "Alcoholics Anonymous: Questions and answers on sponsorship", href: "https://www.aa.org/sites/default/files/literature/assets/p-15_Q&AonSpon.pdf" },
+          { text: "Central California Fellowship of A.A.: About", href: "https://aasacramento.org/about-ccfaa/" },
+          { text: "Central California Fellowship of A.A.: Meeting finder", href: "https://www.aasacramento.org/meetings" },
+          { text: "Narcotics Anonymous: An introduction to NA meetings", href: "https://na.org/e-lit/ip-29-introduction-to-na-meetings/" },
+          { text: "Sacramento Fellowship of Narcotics Anonymous", href: "https://sites.google.com/sacfna.org/welcomehome/home" },
+          { text: "SMART Recovery: Attending your first meeting", href: "https://support.smartrecovery.org/attending-your-first-smart-recovery-meeting" },
+          { text: "Women for Sobriety: About meetings", href: "https://womenforsobriety.org/about-wfs-meetings/" },
+          { text: "Al-Anon: Tips for newcomers", href: "https://al-anon.org/blog/tips-to-pass-on-to-clients-attending-al-anon-as-newcomers/" },
+          { text: "Al-Anon: Meetings", href: "https://al-anon.org/al-anon-meetings/" },
+          { text: "Sacramento County: BHS-SAC", href: "https://dhs.saccounty.gov/us/en/behavioral-health/behavioral-health-services/entry-point/bhs-sac.html" },
+          { text: "SAMHSA: National Helpline", href: "https://www.samhsa.gov/find-help/helplines/national-helpline" },
+          { text: "SAMHSA: 988 Lifeline FAQs", href: "https://www.samhsa.gov/mental-health/988/faqs" },
+        ],
+      },
+    ],
+  },
   {
     slug: "a-new-year-in-recovery",
     title: "A New Year in Recovery: Small Steps, Not Big Resolutions",
